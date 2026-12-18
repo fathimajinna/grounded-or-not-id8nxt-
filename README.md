@@ -1,4 +1,4 @@
-﻿# Grounded or not
+# Grounded or not
 
 Checks which claims in an AI answer a reference document supports.
 
@@ -35,4 +35,3 @@ thresholds on a small labelled set instead of by hand.
 [Write 2 honest sentences: I drafted the first version with an AI assistant, ran the tests, and
 fixed failures (for example, my "unsupported" example was off-topic, and clause splitting broke
 two tests). Add anything you changed or learned yourself.]
-
